@@ -1,0 +1,25 @@
+baseURL = "https://ryanwillie.github.io/loom-blog/"
+languageCode = "en-us"
+title = "Loom: Building a Tensor Library"
+theme = "PaperMod"
+
+[params]
+    description = "Learning systems programming through building PyTorch from scratch"
+    author = "Ryan Williamson"
+    ShowReadingTime = true
+    ShowCodeCopyButtons = true
+
+[[menu.main]]
+    name = "Posts"
+    url = "/posts/"
+    weight = 1
+
+[[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 2
+
+[[menu.main]]
+    name = "GitHub"
+    url = "https://github.com/ryanwillie/loom"
+    weight = 3
