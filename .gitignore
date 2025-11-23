@@ -1,0 +1,22 @@
+# Hugo generated files
+/public/
+/resources/_gen/
+/resources/.cache/
+/assets/jsconfig.json
+hugo_stats.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.log
+
